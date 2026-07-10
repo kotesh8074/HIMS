@@ -1,0 +1,603 @@
+/* ==========================================================
+   HIMS - Responsive Design
+   File: assets/css/responsive.css
+========================================================== */
+
+
+/* ==========================================================
+   LARGE DESKTOP
+========================================================== */
+
+
+@media (max-width:1400px){
+
+
+    .sidebar{
+
+        width:240px;
+
+    }
+
+
+    .main-content{
+
+        margin-left:240px;
+
+    }
+
+
+    .dashboard-stats{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+
+}
+
+
+
+/* ==========================================================
+   DESKTOP / LAPTOP
+========================================================== */
+
+
+@media (max-width:1200px){
+
+
+    .container-fluid{
+
+        padding-left:15px;
+        padding-right:15px;
+
+    }
+
+
+
+    .dashboard-stats{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+
+    .dashboard-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    .stat-card h3{
+
+        font-size:24px;
+
+    }
+
+
+
+    .page-title{
+
+        font-size:22px;
+
+    }
+
+
+}
+
+
+
+/* ==========================================================
+   TABLET VIEW
+========================================================== */
+
+
+@media (max-width:992px){
+
+
+    body{
+
+        font-size:13px;
+
+    }
+
+
+
+    .sidebar{
+
+        left:-260px;
+        z-index:1200;
+
+    }
+
+
+
+    .sidebar.active{
+
+        left:0;
+
+    }
+
+
+
+    .main-content{
+
+        margin-left:0;
+
+    }
+
+
+
+    .topbar{
+
+        padding:0 15px;
+
+    }
+
+
+
+    .page-header{
+
+        padding:15px;
+
+    }
+
+
+
+    .dashboard-wrapper{
+
+        padding:15px;
+
+    }
+
+
+
+    .dashboard-stats{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+
+    .login-box{
+
+        max-width:400px;
+
+    }
+
+
+
+}
+
+
+
+/* ==========================================================
+   MOBILE LANDSCAPE
+========================================================== */
+
+
+@media (max-width:768px){
+
+
+    .container-fluid{
+
+        padding:10px;
+
+    }
+
+
+
+    .topbar{
+
+        height:60px;
+
+    }
+
+
+
+    .page-header{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+
+    }
+
+
+
+    .page-title{
+
+        font-size:20px;
+
+    }
+
+
+
+    .dashboard-stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    .card-body{
+
+        padding:15px;
+
+    }
+
+
+
+    .card-header{
+
+        padding:15px;
+
+    }
+
+
+
+    .table-container{
+
+        padding:15px;
+
+    }
+
+
+
+    .table{
+
+        min-width:700px;
+
+    }
+
+
+
+    .quick-actions{
+
+        flex-direction:column;
+
+    }
+
+
+
+    .quick-action{
+
+        width:100%;
+
+    }
+
+
+}
+/* ==========================================================
+   SMALL MOBILE DEVICES
+========================================================== */
+
+
+@media (max-width:576px){
+
+
+    .login-page{
+
+        padding:15px;
+
+    }
+
+
+
+    .login-box{
+
+        padding:25px 20px;
+        border-radius:20px;
+
+    }
+
+
+
+    .login-title{
+
+        font-size:22px;
+
+    }
+
+
+
+    .sidebar{
+
+        width:230px;
+
+    }
+
+
+
+    .sidebar-logo img{
+
+        width:130px;
+
+    }
+
+
+
+    .topbar{
+
+        padding:0 10px;
+
+    }
+
+
+
+    .user-profile .user-info{
+
+        display:none;
+
+    }
+
+
+
+    .notification{
+
+        width:35px;
+        height:35px;
+
+    }
+
+
+
+    .page-title{
+
+        font-size:18px;
+
+    }
+
+
+
+    .page-breadcrumb{
+
+        font-size:12px;
+
+    }
+
+
+
+    .stat-card{
+
+        padding:18px;
+
+    }
+
+
+
+    .stat-card h3{
+
+        font-size:22px;
+
+    }
+
+
+
+    .stat-card .icon{
+
+        width:50px;
+        height:50px;
+        font-size:22px;
+
+    }
+
+
+
+    .dashboard-panel,
+    .chart-box,
+    .revenue-card{
+
+        padding:18px;
+
+    }
+
+
+
+    .panel-header h4{
+
+        font-size:16px;
+
+    }
+
+
+
+    .doctor-card{
+
+        padding:15px;
+
+    }
+
+
+
+    .profile-card{
+
+        padding:20px;
+
+    }
+
+
+
+    .profile-card .profile-image{
+
+        width:90px;
+        height:90px;
+
+    }
+
+
+
+    .modal-body{
+
+        padding:18px;
+
+    }
+
+
+
+    .modal-footer{
+
+        padding:15px;
+
+    }
+
+
+
+    .btn{
+
+        padding:9px 15px;
+        font-size:13px;
+
+    }
+
+
+
+}
+
+
+
+/* ==========================================================
+   EXTRA SMALL DEVICES
+========================================================== */
+
+
+@media (max-width:400px){
+
+
+    .dashboard-wrapper{
+
+        padding:10px;
+
+    }
+
+
+
+    .login-box{
+
+        padding:20px 15px;
+
+    }
+
+
+
+    .login-logo img{
+
+        width:70px;
+        height:70px;
+
+    }
+
+
+
+    .page-header{
+
+        padding:12px;
+
+    }
+
+
+
+    .stat-card{
+
+        border-radius:15px;
+
+    }
+
+
+
+    .quick-action{
+
+        padding:10px;
+
+    }
+
+
+
+}
+
+
+
+/* ==========================================================
+   SIDEBAR OVERLAY MOBILE
+========================================================== */
+
+
+.sidebar-overlay{
+
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.5);
+    z-index:1100;
+
+}
+
+
+
+.sidebar-overlay.active{
+
+    display:block;
+
+}
+
+
+
+/* ==========================================================
+   MOBILE TABLE SCROLL
+========================================================== */
+
+
+.table-responsive{
+
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+
+}
+
+
+
+/* ==========================================================
+   FLEX RESPONSIVE HELPERS
+========================================================== */
+
+
+@media(max-width:768px){
+
+
+    .flex-mobile-column{
+
+        flex-direction:column!important;
+
+    }
+
+
+
+    .hide-mobile{
+
+        display:none!important;
+
+    }
+
+
+
+    .w-mobile-100{
+
+        width:100%!important;
+
+    }
+
+
+}
+
+
+
+/* ==========================================================
+   RESPONSIVE CSS END
+========================================================== */

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>HIMS | Appointments</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <link rel="stylesheet" href="assets/css/dashboard.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+
+    <script src="assets/js/app.js"></script>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <i class="bi bi-hospital-fill"></i>
+            <span>HIMS</span>
+        </div>
+
+        <ul>
+            <li>
+                <a href="dashboard.html">
+                    <i class="bi bi-grid-fill"></i> Dashboard
+                </a>
+            </li>
+            <li>
+                <a href="reception.html">
+                    <i class="bi bi-person-workspace"></i> Reception
+                </a>
+            </li>
+            <li>
+                <a href="patients.html">
+                    <i class="bi bi-people-fill"></i> Patients
+                </a>
+            </li>
+
+            <li>
+                <a href="doctors.html">
+                    <i class="bi bi-person-badge-fill"></i> Doctors
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="#">
+                    <i class="bi bi-calendar-check-fill"></i> Appointments
+                </a>
+            </li>
+
+            <li>
+                <a href="pharmacy.html">
+                    <i class="bi bi-capsule-pill"></i> Pharmacy
+                </a>
+            </li>
+            <li>
+                <a href="laboratory.html">
+                    <i class="bi bi-eyedropper"></i> Laboratory
+                </a>
+            </li>
+            <li>
+                <a href="billing.html"> <i class="bi bi-receipt"></i> Billing </a>
+            </li>
+            <li>
+                <a href="reports.html">
+                    <i class="bi bi-graph-up-arrow"></i> Reports
+                </a>
+            </li>
+            <li>
+                <a href="settings.html"> <i class="bi bi-gear-fill"></i> Settings </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <h3>Appointments</h3>
+
+            <div class="user" onclick="
+            event.stopPropagation();
+            toggleMenu();
+          ">
+                <i class="bi bi-person-circle"></i> Administrator
+
+                <div class="dropdown" id="profileMenu">
+                    <a href="changepassword.html">
+                        <i class="bi bi-key"></i> Change Password
+                    </a>
+                </div>
+
+                <button class="logout-btn" onclick="
+              logout();
+              event.stopPropagation();
+            ">
+            <i class="bi bi-box-arrow-right"></i>
+          </button>
+            </div>
+        </div>
+
+        <div class="table-card mb-4">
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <label class="form-label">Patient Name</label>
+
+                    <input type="text" class="form-control" placeholder="Enter patient name" />
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label">Doctor</label>
+
+                    <select class="form-select">
+              <option>Select Doctor</option>
+              <option>Dr. David Wilson</option>
+              <option>Dr. Emma Thomas</option>
+              <option>Dr. Robert James</option>
+            </select>
+                </div>
+
+                <div class="col-md-2">
+                    <label class="form-label">Date</label>
+
+                    <input type="date" class="form-control" />
+                </div>
+
+                <div class="col-md-2">
+                    <label class="form-label">Time</label>
+
+                    <input type="time" class="form-control" />
+                </div>
+
+                <div class="col-md-2 d-flex align-items-end">
+                    <button class="btn btn-primary w-100">
+              <i class="bi bi-plus-circle"></i>
+
+              Book
+            </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5>Today's Appointments</h5>
+
+                <input type="search" class="form-control w-25" placeholder="Search..." />
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Patient</th>
+                            <th>Doctor</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>APT001</td>
+
+                            <td>John Smith</td>
+
+                            <td>Dr. David Wilson</td>
+
+                            <td>10 Jul 2026</td>
+
+                            <td>09:30 AM</td>
+
+                            <td>
+                                <span class="badge bg-success"> Confirmed </span>
+                            </td>
+
+                            <td>
+                                <button class="btn btn-sm btn-info text-white">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+
+                                <button class="btn btn-sm btn-warning">
+                    <i class="bi bi-pencil-fill"></i>
+                  </button>
+
+                                <button class="btn btn-sm btn-danger">
+                    <i class="bi bi-trash-fill"></i>
+                  </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>APT002</td>
+
+                            <td>Emma Watson</td>
+
+                            <td>Dr. Emma Thomas</td>
+
+                            <td>10 Jul 2026</td>
+
+                            <td>11:00 AM</td>
+
+                            <td>
+                                <span class="badge bg-warning text-dark"> Pending </span>
+                            </td>
+
+                            <td>
+                                <button class="btn btn-sm btn-info text-white">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+
+                                <button class="btn btn-sm btn-warning">
+                    <i class="bi bi-pencil-fill"></i>
+                  </button>
+
+                                <button class="btn btn-sm btn-danger">
+                    <i class="bi bi-trash-fill"></i>
+                  </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>APT003</td>
+
+                            <td>Michael Lee</td>
+
+                            <td>Dr. Robert James</td>
+
+                            <td>10 Jul 2026</td>
+
+                            <td>02:15 PM</td>
+
+                            <td>
+                                <span class="badge bg-danger"> Cancelled </span>
+                            </td>
+
+                            <td>
+                                <button class="btn btn-sm btn-info text-white">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+
+                                <button class="btn btn-sm btn-warning">
+                    <i class="bi bi-pencil-fill"></i>
+                  </button>
+
+                                <button class="btn btn-sm btn-danger">
+                    <i class="bi bi-trash-fill"></i>
+                  </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
